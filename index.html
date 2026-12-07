@@ -8,25 +8,26 @@
   <title>NAYAB MEYKADA | نایاب میکده</title>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <style>
-    :root{--bg:#090909;--panel:#141414;--gold:#d7b46a;--muted:#b8b1a2;--line:#30291d}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#3a2c16 0,#111 35%,var(--bg) 70%);color:#f7f2e8;font-family:Tahoma,Arial,sans-serif;line-height:1.85}
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+    :root{--bg:#080808;--panel:#121212;--gold:#e4c17a;--muted:#aaa394;--line:#332a1c;--gold2:#a77a37}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#4a3518 0,#17120b 24%,#0b0b0b 58%,var(--bg) 100%);color:#f7f2e8;font-family:"Vazirmatn","DM Sans",Tahoma,sans-serif;line-height:1.9}
     a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
-    header{position:sticky;top:0;z-index:5;background:#090909eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
-    .nav{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:13px 0}.brand{font-weight:900;letter-spacing:2px;color:var(--gold)}
-    .navlinks{display:flex;gap:18px;align-items:center;font-size:13px;color:#ddd}.lang{border:1px solid var(--gold);color:var(--gold);background:transparent;border-radius:30px;padding:7px 14px;cursor:pointer}
-    .hero{text-align:center;padding:75px 0 55px}.logo{width:112px;height:112px;margin:0 auto 18px;border:1px solid var(--gold);border-radius:50%;padding:8px;background:#17130d;box-shadow:0 0 35px #d7b46a25}
-    h1{font-size:clamp(30px,6vw,54px);letter-spacing:3px;margin:5px 0;color:var(--gold)}.sub{color:var(--muted);margin:0 auto 25px;max-width:650px}
-    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{padding:10px 20px;border-radius:28px;border:1px solid var(--gold);background:var(--gold);color:#17120a;font-weight:bold}.btn.outline{background:transparent;color:var(--gold)}
-    section{padding:42px 0}.section-title{text-align:center;color:var(--gold);font-size:25px;margin:0 0 25px}.about{max-width:760px;margin:auto;text-align:center;color:#ddd}
-    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:linear-gradient(145deg,#191919,#101010);border:1px solid var(--line);border-radius:18px;padding:22px;text-align:center}
+    header{position:sticky;top:0;z-index:5;background:rgba(8,8,8,.88);border-bottom:1px solid rgba(228,193,122,.18);backdrop-filter:blur(18px)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:15px 0}.brand{font-weight:900;letter-spacing:2px;color:var(--gold);text-shadow:0 0 22px #d7b46a35}
+    .navlinks{display:flex;gap:22px;align-items:center;font-size:13px;color:#ddd}.navlinks a{transition:color .2s}.navlinks a:hover{color:var(--gold)}.lang{border:1px solid var(--gold);color:var(--gold);background:#1b160d;border-radius:30px;padding:8px 16px;cursor:pointer;transition:.2s}.lang:hover{background:var(--gold);color:#15100a}
+    .hero{text-align:center;padding:90px 0 75px;position:relative}.hero:before{content:"";position:absolute;inset:22px 8% 0;border:1px solid rgba(228,193,122,.12);border-radius:34px;pointer-events:none;background:linear-gradient(145deg,rgba(228,193,122,.055),transparent 48%);z-index:-1}.logo{width:132px;height:132px;margin:0 auto 22px;border:1px solid var(--gold);border-radius:50%;padding:8px;background:#17130d;box-shadow:0 0 0 9px #d7b46a0a,0 0 55px #d7b46a30}
+    h1{font-family:"DM Sans","Vazirmatn",sans-serif;font-size:clamp(32px,6vw,58px);letter-spacing:4px;margin:8px 0;color:var(--gold);text-shadow:0 4px 30px #d7b46a25}.sub{color:#c5bdaE;margin:0 auto 28px;max-width:650px;font-size:16px}
+    .actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 23px;border-radius:30px;border:1px solid var(--gold);background:linear-gradient(135deg,#f0d493,#bd914a);color:#17120a;font-weight:800;box-shadow:0 7px 24px #d7b46a20;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px #d7b46a35}.btn.outline{background:transparent;color:var(--gold);box-shadow:none}
+    section{padding:55px 0}.section-title{text-align:center;color:var(--gold);font-size:27px;margin:0 0 30px;letter-spacing:.3px}.section-title:after{content:"";display:block;width:58px;height:2px;margin:10px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}.about{max-width:760px;margin:auto;text-align:center;color:#ddd;font-size:16px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.card{background:linear-gradient(145deg,rgba(31,27,20,.92),rgba(15,15,15,.98));border:1px solid rgba(228,193,122,.22);border-radius:22px;padding:27px;text-align:center;box-shadow:0 18px 45px #0006;transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-5px);border-color:#d7b46a80}
     .channel-pic{width:100px;height:100px;object-fit:cover;border-radius:50%;border:2px solid var(--gold);background:#292116;margin-bottom:10px}.fallback{width:100px;height:100px;border-radius:50%;display:grid;place-items:center;margin:0 auto 10px;background:#211a10;border:2px solid var(--gold);color:var(--gold);font-size:25px;font-weight:bold}
     .card h3{margin:3px 0;color:var(--gold)}.muted{color:var(--muted);font-size:13px}
-    .bios{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.bio{padding:20px;border:1px solid var(--line);border-radius:15px;background:#141414;color:#eee;text-align:center}
-    .player{background:#121212;border:1px solid var(--line);padding:22px;border-radius:18px}.player input{width:min(600px,100%);padding:13px;border-radius:10px;border:1px solid #51452e;background:#090909;color:white;font:inherit;direction:ltr}
+    .bios{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bio{padding:23px 18px;border:1px solid rgba(228,193,122,.18);border-radius:18px;background:linear-gradient(145deg,#1a1814,#101010);color:#eee;text-align:center;box-shadow:0 12px 30px #0004;transition:.2s}.bio:hover{border-color:#d7b46a88;transform:translateY(-4px);color:var(--gold)}
+    .player{background:linear-gradient(145deg,#191711,#101010);border:1px solid rgba(228,193,122,.25);padding:25px;border-radius:22px;box-shadow:0 18px 45px #0005}.player input{width:min(600px,100%);padding:14px 16px;border-radius:12px;border:1px solid #51452e;background:#090909;color:white;font:inherit;direction:ltr;outline:none}.player input:focus{border-color:var(--gold);box-shadow:0 0 0 3px #d7b46a18}
     .player button{padding:12px 18px;border:0;border-radius:10px;background:var(--gold);font-weight:bold;cursor:pointer;margin:8px}
-    .frame{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:13px;margin-top:16px;background:#050505}.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-    .note{font-size:12px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:25px 0;text-align:center;color:var(--muted);font-size:13px}
-    @media(max-width:700px){.navlinks{display:none}.grid{grid-template-columns:1fr}.bios{grid-template-columns:1fr}.hero{padding-top:50px}}
+    .frame{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:16px;margin-top:16px;background:#050505;border:1px solid #45371f}.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .note{font-size:12px;color:var(--muted)}footer{border-top:1px solid rgba(228,193,122,.2);padding:30px 0;text-align:center;color:var(--muted);font-size:13px;background:#080808}
+    @media(max-width:700px){.navlinks{display:none}.grid{grid-template-columns:1fr}.bios{grid-template-columns:1fr}.hero{padding:60px 0 48px}.hero:before{inset:10px 0 0}.logo{width:116px;height:116px}section{padding:42px 0}}
   </style>
 </head>
 <body>
@@ -39,7 +40,7 @@
 <main>
   <div class="wrap hero">
     <img class="logo" src="assets/logo.svg" alt="NAYAB MEYKADA logo">
-    <h1>NAYAB MEYKADA</h1>
+    <p style="color:#c8a76a;letter-spacing:4px;font-size:11px;margin:0 0 5px">✦ EST. NAYAB MEYKADA ✦</p><h1>NAYAB MEYKADA</h1>
     <p class="sub" data-fa="نایاب میکده؛ دنیایی از عکس‌های خاص، بیوهای زیبا و نوشته‌های متفاوت." data-en="NAYAB MEYKADA — a world of special photos, beautiful bios and unique words.">نایاب میکده؛ دنیایی از عکس‌های خاص، بیوهای زیبا و نوشته‌های متفاوت.</p>
     <div class="actions"><a class="btn" href="https://t.me/heratmaikada" target="_blank" rel="noopener" data-fa="ورود به کانال تلگرام" data-en="Join Telegram">ورود به کانال تلگرام</a><a class="btn outline" href="https://www.youtube.com/channel/UCvR29I3XyiKlmTPIJ418rqQ" target="_blank" rel="noopener" data-fa="دیدن یوتیوب" data-en="Visit YouTube">دیدن یوتیوب</a></div>
   </div>
