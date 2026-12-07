@@ -1,1 +1,0 @@
-# nayab-meykada
